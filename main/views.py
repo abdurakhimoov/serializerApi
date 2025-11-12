@@ -3,7 +3,7 @@ from rest_framework import status
 from rest_framework.response import Response
 from rest_framework.decorators import api_view
 from .models import Author, Book, Article
-from .serializer import AuthorSerializer, BookSerializer, ArticleSerializer
+from .serializer import AuthorSerializer, BookSerializer
 
 
 @api_view(['GET', 'POST'])
