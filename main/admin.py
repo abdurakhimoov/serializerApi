@@ -11,8 +11,4 @@ class BookAdmin(admin.ModelAdmin):
     list_display = ['title', 'author', 'pulished_date']
     search_fields = ['title', 'author']
 
-@admin.register(Article)
-class ArticleAdmin(admin.ModelAdmin):
-    list_display = ['title', 'content' 'author']
-    search_fields = ['title', 'content', 'author']
 
