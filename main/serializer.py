@@ -28,19 +28,3 @@ class BookSerializer(serializers.Serializer):
         instance.pulished_date= validated_data.get('pulished_date', instance.pulished_date)
         return instance
 
-
-class ArticleSerializer(serializers.Serializer):
-    title = serializers.CharField()
-    context = serializers.CharField()
-    author = serializers.CharField()
-
-    def create(self, validated_data):
-        return Article.objects.create(**validated_data)
-    
-
-    def update(self, instance, validated_data):
-        instance.title = validated_data.get('title', instance.title)
-        instance.context = validated_data.get('context', instance.context)
-        instance.author = validated_data.get('title', instance.author)
-        return instance
-    
